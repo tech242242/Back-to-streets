@@ -1,0 +1,29 @@
+.sell-marquee {
+  display: flex;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 160%; /* ✅ Increased width by 20% */
+}
+
+.sell-text {
+  display: inline-block;
+  min-width: 100%;
+  padding-right: 2rem;
+  text-shadow: 0 0 8px #fff, 0 0 15px #00ff88;
+  animation: scroll-loop 10s linear infinite;
+}
+
+.sell-text:hover {
+  text-shadow: 0 0 10px #ffffff, 0 0 25px #00ffaa, 0 0 40px #00ffaa;
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+@keyframes scroll-loop {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
